@@ -39,7 +39,7 @@ jupyter nbconvert --to notebook --execute --inplace 01_lay_du_lieu.ipynb 02_lam_
 ## Ai làm gì, có dùng AI ở đâu
 | Thành viên | Vai trò | Việc chính | Dùng AI |
 |---|---|---|---|
-| Vũ Đình Hiếu | Trưởng nhóm / Kiểm định | Tạo repo, chia việc, duyệt và gộp PR, chạy lại toàn bộ, README | Claude: dựng khung repo (README mẫu, 3 notebook), tạo nhánh, hỗ trợ kiểm tra/gộp PR và soạn README này |
+| Vũ Đình Hiếu | Trưởng nhóm / Kiểm định | Tạo repo, chia việc, duyệt và gộp PR, chạy lại toàn bộ, README | Claude dựng khung repo (README mẫu, 3 notebook) và soạn README này |
 | Nguyễn Đức Duy | Kỹ sư dữ liệu | Notebook 01, đưa dữ liệu gốc lên `data/raw` (PR #3) | Claude tải giúp file CSV ngày 19/12/2026 khi Colab gặp lỗi tải về |
 | Phùng Trí Hiếu | Làm sạch | Notebook 02 (PR #5) | Claude chạy notebook 02 trên dữ liệu thật và viết nhận xét |
 | Vũ Thị Kim Ngân | Phân tích viên | Notebook 03: câu 1 và câu 2 (PR #6) | Claude chạy notebook 03 và viết câu trả lời |
