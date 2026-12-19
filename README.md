@@ -31,7 +31,7 @@ jupyter nbconvert --to notebook --execute --inplace 01_lay_du_lieu.ipynb 02_lam_
 | Thành viên | Vai trò | Việc chính | Dùng AI |
 |---|---|---|---|
 | Hiếu | Trưởng nhóm / Kiểm định | Tạo repo, duyệt và gộp PR, chạy lại toàn bộ | Claude: dựng khung repo, README mẫu |
-| ... | Kỹ sư dữ liệu | Notebook 01, nguồn, ngày tải, giấy phép | |
-| ... | Làm sạch | Notebook 02 | |
-| ... | Phân tích viên | Notebook 03: câu 1 và câu 2 | |
-| ... | Trực quan | Biểu đồ chính, slide kết quả | |
+| Nguyễn Đức Duy | Kỹ sư dữ liệu | Notebook 01, nguồn, ngày tải, giấy phép | |
+| Trí Hiếu | Làm sạch | Notebook 02 | |
+| Kim Ngân | Phân tích viên | Notebook 03: câu 1 và câu 2 | |
+| Nhi | Trực quan | Biểu đồ chính, slide kết quả | |
