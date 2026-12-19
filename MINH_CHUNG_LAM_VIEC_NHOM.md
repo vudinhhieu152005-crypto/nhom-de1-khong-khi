@@ -48,13 +48,4 @@ flowchart LR
 
 ## 5. Sử dụng AI
 
-Nhóm có dùng Claude (Anthropic) làm trợ lý; khớp với cột "Dùng AI" trong README.
-
-| Phần việc | AI hỗ trợ | Thành viên làm |
-|---|---|---|
-| Khung repo | README mẫu, `.gitignore`, code 3 notebook | Trưởng nhóm tạo repo, chia vai |
-| Quản lý repo | Thao tác theo yêu cầu của trưởng nhóm: khoá `main`, tạo nhánh, kiểm tra và gộp PR | Trưởng nhóm quyết định duyệt hay đóng từng PR |
-| Dữ liệu (Duy) | Tải file CSV khi Colab gặp lỗi tải về | Chạy thử notebook 01, nộp CSV qua PR #3 |
-| Làm sạch (Trí Hiếu) | Chạy notebook 02, viết nhận xét | Nộp qua PR #5 |
-| Phân tích (Ngân) | Chạy notebook 03, viết câu trả lời | Nộp qua PR #6, duyệt PR #8 |
-| Trực quan (Nhi) | Biểu đồ xuất từ notebook 03 | Kiểm tra, nộp qua PR #7, dán vào bảng nộp bài |
+Nhóm dùng Claude (Anthropic) để hỗ trợ dựng khung repo và code notebook, chạy notebook và viết nhận xét, câu trả lời ban đầu, cùng các thao tác GitHub (khoá `main`, tạo nhánh, kiểm tra PR). Các thành viên kiểm tra kết quả và nộp phần của mình qua PR. Chi tiết theo từng người xem cột "Dùng AI" trong README.
