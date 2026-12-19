@@ -32,8 +32,8 @@ jupyter nbconvert --to notebook --execute --inplace 01_lay_du_lieu.ipynb 02_lam_
 - `03_phan_tich.ipynb`: trả lời 2 câu hỏi, xuất biểu đồ ra `figures/mua_o_nhiem_theo_thang.png`
 
 ## Kết quả chính (3 câu)
-1. **Hà Nội có nhiều ngày PM2.5 vượt 45 μg/m³ nhất: 453/1.096 ngày (41,3%)**, gấp hơn 2 lần Hải Phòng (17,7%); Cần Thơ 6,7%, TP.HCM 5,1%, Đà Nẵng 1,5%.
-2. **Mùa ô nhiễm hai miền không giống nhau:** miền Bắc cao nhất vào cuối năm – đầu năm (Hà Nội đỉnh tháng 1 và tháng 4, thấp nhất tháng 10), còn miền Nam thấp hơn hẳn và đỉnh lệch sang giữa năm (Cần Thơ tháng 4–5, TP.HCM tháng 6).
+1. **Hà Nội có nhiều ngày PM2.5 vượt 45 μg/m³ nhất: 453/1.096 ngày (41,3%)**, tiếp theo là Hải Phòng (194 ngày, 17,7%); Cần Thơ, TP.HCM và Đà Nẵng thấp hơn hẳn (6,7%, 5,1%, 1,5%).
+2. **Mùa ô nhiễm hai miền không giống nhau:** miền Bắc cao hơn hẳn, Hà Nội đạt đỉnh tháng 4 và tháng 1, là thành phố duy nhất có trung bình tháng vượt 45 μg/m³; miền Nam thấp hơn, đỉnh lệch sang giữa năm (Cần Thơ tháng 5, TP.HCM tháng 6); hai miền chỉ giống nhau ở xu hướng tăng lại vào tháng 11–12.
 3. **Giới hạn:** số liệu là ước tính từ mô hình CAMS chứ không phải đo tại trạm, và trung bình tháng gộp cả 3 năm nên có thể che bớt khác biệt giữa các năm.
 
 ## Ai làm gì, có dùng AI ở đâu
@@ -42,5 +42,5 @@ jupyter nbconvert --to notebook --execute --inplace 01_lay_du_lieu.ipynb 02_lam_
 | Vũ Đình Hiếu | Trưởng nhóm / Kiểm định | Tạo repo, chia việc, duyệt và gộp PR, chạy lại toàn bộ, README | Claude dựng khung repo (README mẫu, 3 notebook) và soạn README này |
 | Nguyễn Đức Duy | Kỹ sư dữ liệu | Notebook 01, đưa dữ liệu gốc lên `data/raw` (PR #3) | Claude tải giúp file CSV ngày 19/12/2026 khi Colab gặp lỗi tải về |
 | Phùng Trí Hiếu | Làm sạch | Notebook 02 (PR #5) | Claude chạy notebook 02 trên dữ liệu thật và viết nhận xét |
-| Vũ Thị Kim Ngân | Phân tích viên | Notebook 03: câu 1 và câu 2 (PR #6) | Claude chạy notebook 03 và viết câu trả lời |
+| Vũ Thị Kim Ngân | Phân tích viên | Notebook 03, tự viết câu trả lời câu 1 và câu 2 (PR #6, #11) | Claude hỗ trợ chạy notebook |
 | Lê Thị Linh Nhi | Trực quan | Biểu đồ chính trong `figures/` (PR #7), dán biểu đồ vào bảng nộp bài | Biểu đồ xuất từ notebook 03 do Claude chạy |
