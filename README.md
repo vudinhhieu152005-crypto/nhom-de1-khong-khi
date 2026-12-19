@@ -1,4 +1,4 @@
-# Nhóm __ — Đề 1: Không khí 5 đô thị
+# Nhóm 1 — Đề 1: Không khí 5 đô thị
 
 ## Đề và hai câu hỏi
 1. Hà Nội, Hải Phòng, Đà Nẵng, TP.HCM, Cần Thơ: nơi nào nhiều ngày vượt 45 μg/m³ nhất?
@@ -8,7 +8,7 @@
 - **Nguồn:** Open-Meteo Air Quality API — https://open-meteo.com/en/docs/air-quality-api (dữ liệu CAMS, Copernicus)
 - **Biến:** `pm2_5`, `pm10` theo giờ (μg/m³), giờ Việt Nam
 - **Khoảng thời gian:** 2023-01-01 → 2025-12-31
-- **Ngày tải:** __/__/2026
+- **Ngày tải:** (Kỹ sư dữ liệu điền sau khi chạy notebook 01)
 - **Giấy phép:** CC BY 4.0 — ghi nguồn Copernicus (CAMS) và Open-Meteo
 - **Lưu ý:** là giá trị ước tính từ mô hình, không phải số đo tại trạm quan trắc
 
