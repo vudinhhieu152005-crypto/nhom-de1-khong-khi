@@ -48,4 +48,4 @@ flowchart LR
 
 ## 5. Sử dụng AI
 
-Nhóm dùng Claude (Anthropic) để hỗ trợ dựng khung repo và code notebook, chạy notebook và viết nhận xét, câu trả lời ban đầu, cùng các thao tác GitHub (khoá `main`, tạo nhánh, kiểm tra PR). Các thành viên kiểm tra kết quả và nộp phần của mình qua PR. Chi tiết theo từng người xem cột "Dùng AI" trong README.
+Nhóm dùng Claude (Anthropic) để hỗ trợ dựng khung repo và code notebook, chạy notebook và viết nhận xét, câu trả lời ban đầu. Các thành viên kiểm tra kết quả và nộp phần của mình qua PR. Chi tiết theo từng người xem cột "Dùng AI" trong README.
