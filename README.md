@@ -32,6 +32,8 @@ jupyter nbconvert --to notebook --execute --inplace 01_lay_du_lieu.ipynb 02_lam_
 - `03_phan_tich.ipynb`: trả lời 2 câu hỏi, xuất biểu đồ ra `figures/mua_o_nhiem_theo_thang.png`
 
 ## Kết quả chính (3 câu)
+**Phát hiện trong một câu:** Hà Nội có nhiều ngày PM2.5 vượt 45 μg/m³ nhất (453/1.096 ngày), và mùa ô nhiễm miền Bắc (tháng 12–4) không trùng với miền Nam.
+
 1. **Hà Nội có nhiều ngày PM2.5 vượt 45 μg/m³ nhất: 453/1.096 ngày (41,3%)**, tiếp theo là Hải Phòng (194 ngày, 17,7%); Cần Thơ, TP.HCM và Đà Nẵng thấp hơn hẳn (6,7%, 5,1%, 1,5%).
 2. **Mùa ô nhiễm hai miền không giống nhau:** miền Bắc cao hơn hẳn, Hà Nội đạt đỉnh tháng 4 và tháng 1, là thành phố duy nhất có trung bình tháng vượt 45 μg/m³; miền Nam thấp hơn, đỉnh lệch sang giữa năm (Cần Thơ tháng 5, TP.HCM tháng 6); hai miền chỉ giống nhau ở xu hướng tăng lại vào tháng 11–12.
 3. **Giới hạn:** số liệu là ước tính từ mô hình CAMS chứ không phải đo tại trạm, và trung bình tháng gộp cả 3 năm nên có thể che bớt khác biệt giữa các năm.
